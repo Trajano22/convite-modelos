@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <!-- O WhatsApp lê estas linhas direto do arquivo: trocar os nomes aqui também. -->
+  <title>André Matheus &amp; Agatha Florencio: convite de casamento</title>
+  <meta name="description" content="Você foi convidado para o nosso casamento. Toque para abrir o convite.">
+  <meta property="og:title" content="André Matheus &amp; Agatha Florencio">
+  <meta property="og:description" content="Você foi convidado para o nosso casamento. Toque para abrir o convite.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#fbe0c4">
+  <link rel="icon" href="img/m3/selo.webp">
+  <link rel="preload" as="image" href="img/papel.webp">
+  <link rel="stylesheet" href="style.css?v=5">
+  <link rel="stylesheet" href="modelo2.css?v=3">
+  <link rel="stylesheet" href="modelo3.css?v=14">
+  <noscript><style>.envelope{display:none}</style></noscript>
+</head>
+<body class="m2 m3 fechado">
+  <div class="envelope" id="envelope">
+    <div class="env-lados sombra"><div class="papel"></div></div>
+    <div class="env-baixo sombra"><div class="papel"></div></div>
+    <div class="env-aba sombra"><div class="papel"></div></div>
+    <button class="lacre" id="lacre" aria-label="Abrir o convite"></button>
+    <p class="dica" aria-hidden="true">Toque para abrir</p>
+  </div>
+
+  <div id="convite" inert>
+  <div class="m2-coluna">
+    <div class="faixa-exemplo" id="faixa" hidden>Versão de exemplo: a data e os lugares são inventados.</div>
+
+    <header class="m2-capa">
+      <img class="canto b" src="img/m3/carta-canto.webp" alt=""><img class="canto a" src="img/m3/carta-canto.webp" alt="">
+      <img class="ramo b" src="img/m3/lirios.webp?v=2" alt=""><img class="ramo a" src="img/m3/lirios.webp?v=2" alt="">
+      <img id="foto" data-campo="fotoCapaVintage" alt="">
+      <div class="textos">
+        <h1 class="nomes" data-nomes></h1>
+        <p id="data" data-formato="partes"></p>
+        <dl class="contagem" id="contagem" aria-label="Contagem regressiva">
+          <div><dt>dias</dt><dd>0</dd></div><div><dt>horas</dt><dd>0</dd></div><div><dt>min</dt><dd>0</dd></div><div><dt>seg</dt><dd>0</dd></div>
+        </dl>
+        <p class="contagem-fim" id="contagem-fim" hidden></p>
+      </div>
+    </header>
+    <div class="rasgo" aria-hidden="true"><img class="tira" src="img/m3/carta-tira.webp" alt=""></div>
+
+    <main>
+      <section class="creme convidados">
+        <h2>Queridos convidados!</h2>
+        <p class="miudo" id="mensagem"></p>
+        <img class="solta" src="img/m3/lirios.webp?v=2" alt="" loading="lazy">
+      </section>
+
+      <section class="telha painel guarde">
+        <img src="img/m3/cabelos.webp" alt="" loading="lazy">
+        <div class="folhinha" id="calendario"></div>
+      </section>
+      <section class="telha m2-locais"><div class="locais" id="locais"></div></section>
+    <div class="rasgo" aria-hidden="true"><img class="tira" src="img/m3/carta-tira.webp" alt=""><img class="ramo-tira" src="img/m3/hibiscos.webp" alt=""></div>
+
+      <section class="creme" style="padding:0 0 1px">
+        <div class="quadro">
+          <div><h2>Programação</h2><ol class="programa" id="programa" data-icones></ol></div>
+          <img src="img/m3/quadro.webp?v=3" alt="">
+        </div>
+      </section>
+
+      <section class="creme m2-traje">
+        <h2>Traje</h2>
+        <h3 id="traje-nome"></h3>
+        <p class="miudo" id="traje-texto"></p>
+        <h3 class="quem">Cavaleiros</h3>
+        <div class="trio eles" role="img" aria-label="Três cavaleiros de armadura: um de escudo, um de túnica vinho e um de capa clara">
+          <img src="img/m3/cavaleiro-1.webp" alt=""><img src="img/m3/cavaleiro-3.webp" alt=""><img src="img/m3/cavaleiro-2.webp" alt="">
+        </div>
+        <h3 class="quem">Camponesas</h3>
+        <div class="trio elas" role="img" aria-label="Três camponesas de vestido longo, em pinturas do século 19">
+          <span><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Heading_to_the_Fields_1%29.jpg/500px-Heading_to_the_Fields_1%29.jpg" alt=""></span><span><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/The_Fruit_Seller_in_La_Serenissima.jpg/500px-The_Fruit_Seller_in_La_Serenissima.jpg" alt=""></span><span><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Gathering_Roses%29.jpg/500px-Gathering_Roses%29.jpg" alt=""></span>
+        </div>
+        <ul class="cores" id="cores"></ul>
+      </section>
+    <div class="rasgo" aria-hidden="true"><img class="tira" src="img/m3/carta-tira.webp" alt=""></div>
+
+      <section class="telha m2-presentes">
+        <h2>Presentes</h2>
+        <img class="desenho" src="img/m2/presentes.svg" alt="" loading="lazy">
+        <p class="miudo" id="presentes-texto"></p>
+        <div class="icones" aria-hidden="true"><img src="img/m2/presente-casa.svg" alt=""><img src="img/m2/presente-panela.svg" alt=""><img src="img/m2/presente-xicara.svg" alt=""><img src="img/m2/presente-tacas.svg" alt=""></div>
+      </section>
+
+      <section class="telha painel confirme">
+        <img src="img/m3/mao.webp" alt="" loading="lazy">
+        <div>
+          <p class="miudo">Por favor, confirme sua presença até <span id="ate"></span>, respondendo ao formulário</p>
+          <button class="botao pilula" id="abrir-form">Confirmar presença</button>
+        </div>
+      </section>
+    <div class="rasgo" aria-hidden="true"><img class="tira" src="img/m3/carta-tira.webp" alt=""><img class="ramo-tira" src="img/m3/hibiscos.webp" alt=""></div>
+
+      <section class="creme m2-fim">
+        <div class="fotos-festa">
+          <h2>Suas fotos</h2>
+          <p class="miudo">No dia da festa, cada mesa terá um QR code. Aponte a câmera e mande para nós as fotos que você tirou.</p>
+          <a class="botao" id="ver-fotos" href="fotos.html?de=modelo3" hidden>Ver como vai funcionar</a>
+        </div>
+        <p class="com-amor">Com amor,<br><span data-nomes></span></p>
+        <img class="casal" src="img/m3/casal-rosas.webp" alt="" loading="lazy">
+      </section>
+    </main>
+
+    <footer class="rodape">
+      <a class="marca" href="https://dev-wrk.vercel.app" target="_blank" rel="noopener"><img src="img/devwrk.svg" alt="">Feito por Dev.wrk</a>
+      <small>© <span data-ano></span> Dev.wrk. Todos os direitos reservados.</small>
+    </footer>
+  </div>
+  <dialog id="dialogo" aria-labelledby="titulo-form">
+    <h2 id="titulo-form">Você vem?</h2>
+        <form id="form" novalidate>
+          <label>Seu nome <input type="text" name="nome" autocomplete="name" maxlength="80"></label>
+          <label>Quantas pessoas, contando com você
+            <select name="qtd"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></label>
+          <p class="erro" id="erro" role="alert" hidden>Escreva seu nome para sabermos quem respondeu.</p>
+          <button class="botao" name="r" value="sim">Vou, com alegria</button>
+          <button class="botao vazado" name="r" value="nao">Não vou conseguir</button>
+        </form>
+    <button class="botao vazado" id="fechar-form" style="border:0;width:100%;margin-top:8px">Fechar</button>
+  </dialog>
+  </div>
+  <div class="aviso" id="aviso" role="status" hidden></div>
+  <script src="dados.js?v=3"></script>
+  <script src="script.js?v=3"></script>
+</body>
+</html>

@@ -1,0 +1,100 @@
+/* Modelo 3 (vintage, renascentista): mesma estrutura do modelo 2; aqui só o que muda. Arte em img/m3/. */
+@font-face { font-family: "EB Garamond"; src: url(https://cdn.jsdelivr.net/fontsource/fonts/eb-garamond@latest/latin-500-italic.woff2) format("woff2"); font-style: italic; font-display: swap; }
+/* Só branco e laranja claro: o casal não quer fundo marrom. */
+.m3 { --telha: #fbe0c4; --creme: #fffaf2; --ouro: #b0672a; --vinho: #7a2c1c; --manuscrita: "EB Garamond", Georgia, serif; background: #fdebd8; }
+.m3 .telha { background: linear-gradient(rgb(253 222 190 / .8), rgb(253 222 190 / .8)), url(img/m3/pergaminho.webp) center top / 480px; color: #4a2416; }
+.m3 .creme { background: linear-gradient(rgb(255 251 245 / .78), rgb(255 251 245 / .78)), url(img/m3/pergaminho.webp) center top / 480px; color: #4a2416; }
+.m3 .m2-coluna { box-shadow: 0 0 40px rgb(150 80 30 / .22); }
+.m3 .faixa-exemplo { background: #f6c698; color: #4a2416; }
+.m3 :is(h2, .com-amor, .nomes) { font-style: italic; font-weight: 500; }
+.m3 h2 { font-size: 12cqw; }
+.m3 .telha h2, .m3 .m2-locais .local h3 { color: var(--vinho); }
+.m3 .m2-locais .local h3 { font-style: italic; font-weight: 500; font-size: 12cqw; }
+.m3 .m2-locais .local h3 span { font-style: normal; color: var(--ouro); }
+
+/* Envelope de pergaminho com lacre vinho */
+html:has(.m3) { background: #fdebd8; }
+.m3 .papel { background: #e6d3b0 url(img/m3/pergaminho.webp) center / 700px; }
+.m3 .papel::after { content: ""; position: absolute; inset: 0; background: url(img/papel.webp) center / cover; filter: grayscale(1) contrast(1.35) brightness(2.35) sepia(.35); mix-blend-mode: multiply; opacity: .75; }
+.m3 .envelope .lacre { background-image: url(img/m3/selo.webp); }
+.m3 .envelope .dica { color: #4a2416; text-shadow: 0 1px 0 rgb(255 245 225 / .7); }
+
+/* Capa */
+.m3 .m2-capa { aspect-ratio: 375 / 730; background: radial-gradient(80% 45% at 50% 68%, rgb(255 250 240 / .95), transparent), linear-gradient(rgb(255 226 196 / .72), rgb(250 196 146 / .72)), url(img/m3/pergaminho.webp) center / 480px; color: #4a2416; }
+.m3 .m2-capa :is(.textos, .textos *) { text-shadow: none; }
+.m3 .m2-capa .contagem, .m3 .m2-capa .contagem * { color: #4a2416; text-shadow: none; }
+.m3 .m2-capa::before { content: none; }
+.m3 .m2-capa > img { inset: auto; height: auto; object-fit: contain; max-width: none; }
+.m3 .m2-capa > #foto { left: 13%; bottom: 7cqw; width: 80%; filter: drop-shadow(0 10px 18px rgb(110 50 15 / .45)); }
+.m3 .m2-capa > .canto { width: 66cqw; bottom: -4cqw; filter: drop-shadow(0 0 12px rgb(110 50 15 / .35)); }
+.m3 .m2-capa > .canto.a { right: -14cqw; }
+.m3 .m2-capa > .canto.b { left: -26cqw; transform: rotate(90deg); }
+.m3 .m2-capa > .ramo { width: 46cqw; filter: drop-shadow(0 4px 8px rgb(110 50 15 / .45)); }
+.m3 .m2-capa > .ramo.a { right: -5cqw; bottom: 8cqw; }
+.m3 .m2-capa > .ramo.b { left: -13cqw; bottom: 14cqw; transform: rotate(62deg); }
+.m3 .m2-capa .textos { padding-top: 11cqw; }
+.m3 .m2-capa .nomes { font-size: min(15cqw, calc(188cqw / var(--letras))); color: var(--vinho); }
+.m3 .m2-capa .nomes .e { font-size: .62em; line-height: 1.1; color: var(--ouro); }
+.m3 #data span + span { border-color: var(--ouro); }
+
+/* Tira de carta entre as partes */
+.m3 .rasgo > .tira { left: -4%; width: 108%; height: 27cqw; object-fit: cover; top: -14cqw; filter: drop-shadow(0 3px 6px rgb(110 50 15 / .4)); }
+.m3 .ramo-tira { position: absolute; right: 13cqw; top: -39cqw; width: 19cqw; transform: rotate(-52deg); filter: drop-shadow(0 4px 8px rgb(110 50 15 / .4)); }
+
+.m3 .convidados { padding: 25cqw 28px 8cqw; }
+.m3 .creme:has(.quadro) { display: flow-root; }
+.m3 .convidados .solta { width: 56cqw; max-width: none; margin: 18px -28px 0 auto; filter: drop-shadow(0 5px 8px rgb(60 25 5 / .45)); }
+
+/* Pinturas em janela de arco, como as do traje */
+.m3 .painel { padding: 24cqw 28px 40px; }
+.m3 .guarde { padding-top: 48px; }
+.m3 .painel > img { width: 100%; aspect-ratio: 1 / 1.02; object-fit: cover; object-position: top; border-radius: 999px 999px 8px 8px; border: 4px solid #c8924f; outline: 1px solid #8a5a26; outline-offset: 3px; box-shadow: 0 10px 22px rgb(110 50 15 / .3); }
+.m3 .painel > div { margin-top: 34px; }
+.folhinha ol { display: grid; grid-template-columns: repeat(7, 1fr); margin: 18px 0 20px; padding: 0; list-style: none; font: 400 1.25rem/2.1 var(--titulo); }
+.folhinha li { padding: 0; border: 0; }
+.folhinha .semana { font-size: 1.0625rem; color: var(--ouro); }
+.folhinha .dia { justify-self: center; width: 2.1em; border-radius: 50%; background: var(--vinho); box-shadow: 0 0 0 2px var(--ouro); color: #fff6e6; }
+
+/* Quadro: ornamento dourado do casal nos cantos (img/m3/quadro.webp já traz o papel claro). */
+.m3 .quadro { aspect-ratio: 1000 / 1560; margin-inline: 1.5cqw; margin-bottom: 32px; }
+.m3 .m2-traje { padding-top: 24px; }
+.m3 .quadro > img { filter: drop-shadow(0 8px 12px rgb(110 50 15 / .3)); }
+.m3 .quadro::before { content: none; }
+.m3 .quadro > div { inset: 9.5% 15.5% 13%; z-index: 1; }
+.m3 .quadro h2 { font-size: 8.4cqw; }
+.m3 .quadro .programa { margin-top: 3cqw; }
+.m3 .quadro .programa img { width: 62%; }
+.m3 :is(.quadro > div, .m2-traje, .m2-fim) { color: var(--vinho); }
+.m3 .quadro .programa { background-image: linear-gradient(var(--vinho), var(--vinho)); }
+
+/* Traje */
+.m3 .quem { margin: 34px 0 16px; font-style: italic; font-family: var(--manuscrita); font-size: 2rem !important; }
+.trio { display: grid; grid-template-columns: repeat(3, 1fr); }
+.eles { grid-template-columns: 1fr .9fr 1.25fr; align-items: end; margin: 0 -14px; }
+.eles img { height: 72cqw; width: 100%; object-fit: contain; object-position: bottom; filter: drop-shadow(0 6px 6px rgb(50 20 5 / .45)); }
+.eles img { max-width: none; width: 118%; margin-left: -9%; }
+.elas { gap: 9px; margin: 0 -14px; }
+.elas span { aspect-ratio: 1 / 2.1; overflow: hidden; border-radius: 999px 999px 6px 6px; border: 3px solid #b98242; outline: 1px solid #6d4119; outline-offset: 2px; box-shadow: 0 6px 12px rgb(50 20 5 / .4); }
+.elas img { width: 100%; height: 100%; max-width: none; object-fit: cover; filter: sepia(.25); }
+.elas span:nth-child(1) img { object-position: 42% 50%; transform: scale(1.3); transform-origin: 50% 72%; }
+.elas span:nth-child(2) img { object-position: 45% 50%; transform: scale(1.12); }
+.elas span:nth-child(3) img { object-position: 46% 50%; transform: scale(1.25); transform-origin: 50% 55%; }
+
+.m3 .m2-presentes { padding-bottom: 14cqw; }
+.m3 .confirme { padding-top: 40px; padding-bottom: 34cqw; }
+.m3 .confirme .miudo { margin-bottom: 24px; font-size: 1.3125rem; }
+.m3 .telha .botao { background: var(--vinho); border-color: var(--vinho); color: #fffaf2; }
+.m3 .telha .botao:hover { background: #96402b; border-color: #96402b; color: #fff; }
+.m3 .m2-presentes img { filter: brightness(.5) saturate(1.9); }
+.m3 .rodape :is(.marca, small) { color: #5e2c17; }
+.m3 .m2-fim .casal { width: 74%; margin: 0 auto; filter: drop-shadow(0 8px 10px rgb(50 20 5 / .45)); }
+.m3 .m2-fim { padding-bottom: 26px; }
+.m3 .com-amor { font-size: min(10cqw, calc(128cqw / var(--letras))); }
+.m3 #dialogo h2 { color: var(--vinho); }
+
+/* Computador e tablet: carta e convite com proporção de celular, no centro. No celular ocupam a tela toda. */
+@media (min-width: 600px) {
+  .m3 { --largura: clamp(375px, 50vh, 480px); }
+  .m3 .m2-coluna { max-width: var(--largura); }
+  .m3 .envelope { left: calc(50% - var(--largura) / 2); right: auto; width: var(--largura); }
+}

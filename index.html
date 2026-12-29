@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <!-- O WhatsApp lê estas linhas direto do arquivo: trocar os nomes aqui também. -->
+  <title>André Matheus &amp; Agatha Florencio: convite de casamento</title>
+  <meta name="description" content="Você foi convidado para o nosso casamento. Toque para abrir o convite.">
+  <meta property="og:title" content="André Matheus &amp; Agatha Florencio">
+  <meta property="og:description" content="Você foi convidado para o nosso casamento. Toque para abrir o convite.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#ab4b28">
+  <link rel="icon" href="img/selo.webp">
+  <link rel="preload" as="image" href="img/papel.webp">
+  <link rel="stylesheet" href="style.css?v=5">
+  <noscript><style>.envelope{display:none}</style></noscript>
+</head>
+<body class="fechado">
+  <div class="envelope" id="envelope">
+    <div class="env-lados sombra"><div class="papel"></div></div>
+    <div class="env-baixo sombra"><div class="papel"></div></div>
+    <div class="env-aba sombra"><div class="papel"></div></div>
+    <button class="lacre" id="lacre" aria-label="Abrir o convite"></button>
+    <p class="dica" aria-hidden="true">Toque para abrir</p>
+  </div>
+
+  <div id="convite" inert>
+    <div class="faixa-exemplo" id="faixa" hidden>Versão de exemplo: a data e os lugares são inventados.</div>
+
+    <header class="inicio">
+      <img class="flor alto" src="img/flores-alto.svg" alt="">
+      <img class="flor baixo" src="img/flores-baixo.svg" alt="">
+      <div class="arco"><img id="foto" alt="Foto dos noivos"></div>
+      <div class="textos">
+        <h1 class="nomes" data-nomes></h1>
+        <p class="quando"><b id="data"></b><span id="cidade"></span></p>
+        <dl class="contagem" id="contagem" aria-label="Contagem regressiva">
+          <div><dt>dias</dt><dd>0</dd></div><div><dt>horas</dt><dd>0</dd></div><div><dt>min</dt><dd>0</dd></div><div><dt>seg</dt><dd>0</dd></div>
+        </dl>
+        <p class="contagem-fim" id="contagem-fim" hidden></p>
+      </div>
+    </header>
+
+    <main>
+      <section class="bloco escuro mensagem"><p id="mensagem"></p></section>
+
+      <section class="bloco dia"><div class="miolo">
+        <h2>O dia</h2>
+        <div class="locais" id="locais"></div>
+        <ol class="programa" id="programa"></ol>
+      </div></section>
+
+      <div class="galeria" id="galeria"></div>
+
+      <section class="bloco claro traje"><div class="miolo">
+        <h2>O que vestir</h2>
+        <h3 id="traje-nome"></h3>
+        <p id="traje-texto"></p>
+        <ul class="cores" id="cores"></ul>
+      </div></section>
+
+      <section class="bloco presentes"><div class="miolo">
+        <h2>Presentes</h2>
+        <p id="presentes-texto"></p>
+        <div id="lojas"></div>
+      </div></section>
+
+      <section class="bloco escuro confirmar"><div class="miolo">
+        <h2>Você vem?</h2>
+        <p>Responda até <span id="ate"></span>. Sua resposta vai pelo WhatsApp.</p>
+        <form id="form" novalidate>
+          <label>Seu nome <input type="text" name="nome" autocomplete="name" maxlength="80"></label>
+          <label>Quantas pessoas, contando com você
+            <select name="qtd"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></label>
+          <p class="erro" id="erro" role="alert" hidden>Escreva seu nome para sabermos quem respondeu.</p>
+          <button class="botao" name="r" value="sim">Vou, com alegria</button>
+          <button class="botao vazado" name="r" value="nao">Não vou conseguir</button>
+        </form>
+      </div></section>
+
+      <section class="bloco claro festa"><div class="miolo">
+        <h2>Suas fotos da festa</h2>
+        <p>No dia, cada mesa terá um QR code. Aponte a câmera e mande as fotos que você tirou: queremos ver a festa pelos seus olhos.</p>
+        <a class="botao" id="ver-fotos" href="fotos.html" hidden>Ver como vai funcionar</a>
+      </div></section>
+    </main>
+
+    <footer class="rodape">
+      <p class="nomes" data-nomes></p>
+      <a class="marca" href="https://dev-wrk.vercel.app" target="_blank" rel="noopener"><img src="img/devwrk.svg" alt="">Feito por Dev.wrk</a>
+      <small>© <span data-ano></span> Dev.wrk. Todos os direitos reservados.</small>
+    </footer>
+  </div>
+  <div class="aviso" id="aviso" role="status" hidden></div>
+  <script src="dados.js?v=2"></script>
+  <script src="script.js?v=3"></script>
+</body>
+</html>

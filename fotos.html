@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Fotos da festa</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#ab4b28">
+  <link rel="icon" href="img/lacre.webp">
+  <link rel="stylesheet" href="style.css?v=3">
+</head>
+<body>
+  <div class="pagina-fotos">
+    <img class="flor alto" src="img/flores-alto.svg" alt="">
+    <img class="flor baixo" src="img/flores-baixo.svg" alt="">
+    <main>
+      <h1>Mande suas fotos</h1>
+      <p>Escolha as fotos que você tirou na festa. Elas vão direto para <span id="noivos"></span>, e só o casal vê.</p>
+      <p id="demo" hidden><b>Demonstração:</b> o Drive ainda não foi ligado, então nada é enviado de verdade.</p>
+      <form id="form">
+        <label>Seu nome (opcional) <input type="text" id="nome" autocomplete="name" maxlength="60"></label>
+        <label class="botao vazado escolher"><span id="escolher-texto">Escolher fotos</span><input type="file" id="arquivos" accept="image/*" multiple></label>
+        <div class="previas" id="previas"></div>
+        <progress id="barra" hidden></progress>
+        <p id="estado" role="status"></p>
+        <button class="botao" id="enviar" hidden></button>
+      </form>
+      <a class="marca" id="voltar" href="index.html#convite">Voltar ao convite</a>
+      <a class="marca" href="https://dev-wrk.vercel.app" target="_blank" rel="noopener"><img src="img/devwrk.svg" alt="">Feito por Dev.wrk</a>
+    </main>
+  </div>
+  <script src="dados.js"></script>
+  <script src="fotos.js?v=2"></script>
+</body>
+</html>
